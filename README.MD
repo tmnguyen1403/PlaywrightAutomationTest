@@ -21,3 +21,6 @@ The project is a reference from https://github.com/microsoft/ai-agents-for-begin
 2. create python venv
 3. Install requirement: python3 -m pip install -r requirements.txt
 4. Test with notebook 11-mcpplaywright_improve.ipynb
+
+## Test iteration
+1. There is a big difference between using gpt-5-nano vs gpt-4.1-mini. I think we should start testing on gpt-5-nano
