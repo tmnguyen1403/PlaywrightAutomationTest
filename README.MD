@@ -24,3 +24,7 @@ The project is a reference from https://github.com/microsoft/ai-agents-for-begin
 
 ## Test iteration
 1. There is a big difference between using gpt-5-nano vs gpt-4.1-mini. I think we should start testing on gpt-5-nano
+
+## Reference
+
+1. Manual function invocation: https://learn.microsoft.com/en-us/semantic-kernel/concepts/ai-services/chat-completion/function-calling/function-invocation?pivots=programming-language-python
